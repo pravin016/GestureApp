@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">GestureApp</string>
+    <string name="accessibility_service_description">Allows GestureApp to perform system navigation actions based on hand gestures.</string>
 </resources>
